@@ -29,13 +29,20 @@ Education:
 Focus:
   - Networking
   - Web Security (Defense)
-  - Web Development / Personal project fun
+  - Personal project fun
 
 Languages:
   - Python
   - JavaScript
   - SQL
   - C#
+
+Dabbled:
+  - Haskell
+  - C++
+  - md
+  - html/css
+  - C
 
 Fun Facts:
   I enjoy building projects that solve my real-world needs.
