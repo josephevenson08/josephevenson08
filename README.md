@@ -24,12 +24,12 @@ Name: Joseph Evenson
 
 Education:
   - Missouri Southern State University (B.S.) (Graduated May 2025, Information Technology)
-  - Saint Louis University (M.S.) (Graduation May 2027, Computer Science)
+  - Saint Louis University (M.S.) (Graduation is May 2027, Computer Science)
 
 Focus:
-  - Interested in Hardware limitations
-  - Networking / Blue Team
-  - Web Development
+  - Networking
+  - Web Security (Defense)
+  - Web Development / Personal project fun
 
 Languages:
   - Python
