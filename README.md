@@ -121,7 +121,7 @@ width="25%" />
 
 | Project | What it is | Stack |
 |:--|:--|:--|
-| **[TunezBot](https://github.com/josephevenson08/TunezBot)** | Discord music bot with Raspberry Pi 24/7 setup: slash commands, queue control, loop, YouTube search + playback. | `JavaScript` `Node.js` `Discord.js` |
+| **[TunezBot](https://github.com/josephevenson08/TunezBot)** | Discord music bot with Raspberry Pi 24/7 setup: slash commands, queue control, loop, YouTube search + playback, etc | `JavaScript` `Node.js` `Discord.js` |
 | **[project-defeat](https://github.com/josephevenson08/project-defeat)** | All-in-one stop for TBC Anniversary information, BiS planner, guides, farming, sims, and class/spec utilities. | `JavaScript` `Python` |
 | **[illidari-marks](https://github.com/josephevenson08/illidari-marks)** | Raid consumable audit + fair Marks of the Illidari split from Warcraft Logs. | `JavaScript` `Python` |
 
