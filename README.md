@@ -46,7 +46,7 @@ Dabbled:
 
 Fun Facts:
   I enjoy building projects that solve my real-world needs.
-  I also enjoy building projects based off games I play.
+  I also enjoy building projects based off games I play. 
 ```
 
 <div align="center">
@@ -69,7 +69,7 @@ width="25%" />
 
 ---
 
-## Contribution Snake
+## Contribution  Game  Snake
 
 <div align="center">
 
