@@ -107,7 +107,7 @@ width="25%" />
 
 ## WiP (Projects that are Me)
 
-### Summer 2026 is when I really went and did things I wanted to do, things I've thought about in the past.
+### Summer 2026 is when I really went and did things I wanted to do, things I've thought about in the past and here is where you can see some of them!
 
 #### <strong>TunezBot</strong> came up one night while in call on Discord when our music bot wasn't working the way my friends and I wanted it to, so I thought to myself, "I wonder if I could make my own."
 
