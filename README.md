@@ -143,7 +143,7 @@ width="25%" />
 <div align="center">
 
 
-### Check back often to see more updates!
+### Check back often to see more updates! :p
 
 <img src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3MW55eHB0ZHN2OW5zaHdub2N1ZTZ4NTI1empsczM3OW1pZ2VyMXlmbiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/cFdHXXm5GhJsc/giphy.gif" width="50%" />
 
