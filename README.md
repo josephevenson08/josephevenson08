@@ -28,7 +28,7 @@ Education:
 
 Focus:
   - Networking
-  - Web Security (Defense)
+  - Web Security
   - Personal project fun
 
 Languages:
