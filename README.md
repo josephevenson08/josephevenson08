@@ -42,7 +42,7 @@ Dabbled:
   - C++
   - md
   - html/css
-  - C
+  - C (ish)
 
 Fun Facts:
   I enjoy building projects that solve my real-world needs.
