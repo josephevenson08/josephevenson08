@@ -92,6 +92,28 @@ width="25%" />
 |:--|:--|:--|
 | **[project-defeat](https://github.com/josephevenson08/project-defeat)** | All-in-one stop for TBC Anniversary information, BiS planner, guides, farming, sims, and class-spec utilities. | `JavaScript` `Python` |
 | **[Benchmarking-Defenses-against-Webscrapers](https://github.com/josephevenson08/Benchmarking-Defenses-against-Webscrapers-local-test)** | benchmark testing for DOM level defenses against increasing difficulty of web scrapers with a poster presentation. | `JavaScript` `Python` |
+
+<br>
+
+## Research Poster
+
+<div align="center">
+
+### Which Page Defenses Stop Which Web Scrapers?
+
+<a href="assets/webscraper-defense-poster.jpg"><img src="assets/webscraper-defense-poster.jpg" width="95%" alt="Research poster: Which Page Defenses Stop Which Web Scrapers? Testing four page defenses against four scrapers, from HTML parsers to an LLM" /></a>
+
+<sub>CSCI 5360 Web Technologies · Saint Louis University · Fall 2026 · click the poster to view it full size</sub>
+
+</div>
+
+I tested **4 page defenses** (DOM shuffling, honeypot links, live DOM poisoning, tarpit) against **4 scrapers** of rising skill, from a raw-HTML parser to a local LLM, on a local site with **70 known answers** over **57 runs**.
+**Main finding:** every defense is beaten by one scraper skill. Basic scrapers got 0–6% right, but an adaptive scraper that reads the on-screen order still got 100% against all four defenses. Shuffling also broke screen-reader order, which no automated check caught.
+
+Code and data: **[Benchmarking-Defenses-against-Webscrapers](https://github.com/josephevenson08/Benchmarking-Defenses-against-Webscrapers-local-test)**
+
+<br>
+
 ## Projects I've done for School
 
 <br>
